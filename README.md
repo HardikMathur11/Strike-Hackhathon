@@ -31,8 +31,8 @@ This project focuses on **clean UI design**, smooth animations, gradients, and l
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/<your-username>/<repo-name>.git
-cd <repo-name>
+git clone https://github.com/HardikMathur11/Strike-Hackhathon.git
+cd <Strike-Hackhathon>
 ```
 ### 2.Open locally
 - Double-click index.html or open in browser:
@@ -55,15 +55,15 @@ start index.html
 
 ### Contributions are always welcome!.If you have ideas to improve the design or add new sections:
 
-- 1.Fork the repo
+- Fork the repo
 
-- 2.Create your feature branch (git checkout -b feature-name)
+- Create your feature branch (git checkout -b feature-name)
 
-- 3.Commit changes (git commit -m 'Add some feature')
+- Commit changes (git commit -m 'Add some feature')
 
- - 4.Push to the branch (git push origin feature-name)
+- Push to the branch (git push origin feature-name)
 
-- 5.Open a Pull Request
+- Open a Pull Request
 
 ---
 
