@@ -1,19 +1,38 @@
-⚡ STRIKE — Premium Coding Education Webpage
-🔗 Live Demo
-👉 Visit STRIKE Website
+# ⚡ STRIKE — Premium Coding Education Webpage
 
-🧠 Project Overview
-STRIKE is a modern and visually appealing educational landing page designed using only HTML and CSS.
-It showcases an online coding platform where learners can explore courses, mentors, and learning opportunities in tech.
+[🔗 Live Demo](https://lnkd.in/emXBwnw2) — Visit STRIKE Website
 
-This project focuses on clean UI design, smooth animations, gradients, and layout balance — all implemented without JavaScript to demonstrate strong HTML/CSS skills.
+---
 
-🎨 Features
-Responsive hero section with gradient background
-Animated elements and hover effects using pure CSS
-Structured course and mentor sections
-Bold typography and color contrast for better readability
-Footer with quick links and contact section
+## 🧠 Project Overview
+STRIKE is a modern and visually appealing educational landing page designed using **only HTML and CSS**. It showcases an online coding platform where learners can explore courses, mentors, and learning opportunities in tech.
+
+This project focuses on **clean UI design**, smooth animations, gradients, and layout balance — all implemented **without JavaScript** to demonstrate strong HTML/CSS skills.
+
+---
+💡 Tech Stack
+
+-HTML5
+-CSS3 (Flexbox, Grid, Animations, Transitions)
+
+---
+
+## 🎨 Features
+- Responsive hero section with gradient background  
+- Animated elements and hover effects using pure CSS  
+- Structured course and mentor sections  
+- Bold typography and color contrast for better readability  
+- Footer with quick links and contact section  
+
+---
+
+## ⚙️ Setup Instructions
+
+### 1. Clone the Repository
+```bash
+git clone https://github.com/<your-username>/<repo-name>.git
+cd <repo-name>
+
 
 Setup Instructions
 
