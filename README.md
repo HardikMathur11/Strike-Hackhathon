@@ -51,21 +51,7 @@ start index.html
 - Vercel: import the repo and deploy (static site, no build step)
 
 ---
-## 🤝 Contributing
 
-### Contributions are always welcome!.If you have ideas to improve the design or add new sections:
-
-- Fork the repo
-
-- Create your feature branch (git checkout -b feature-name)
-
-- Commit changes (git commit -m 'Add some feature')
-
-- Push to the branch (git push origin feature-name)
-
-- Open a Pull Request
-
----
 
 ## 🧑‍💻 Author
 Hardik Mathur
