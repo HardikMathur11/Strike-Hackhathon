@@ -1,7 +1,5 @@
 # ⚡ STRIKE — Premium Coding Education Webpage
 
-[🔗 Live Demo](https://lnkd.in/emXBwnw2) — Visit STRIKE Website
-
 ---
 
 ## 🧠 Project Overview
@@ -26,6 +24,10 @@ This project focuses on **clean UI design**, smooth animations, gradients, and l
 
 ---
 
+## [🔗 Live Demo](https://lnkd.in/emXBwnw2) — Visit STRIKE Website
+
+---
+
 ## ⚙️ Setup Instructions
 
 ## ⚙️ Setup Instructions
@@ -35,16 +37,18 @@ This project focuses on **clean UI design**, smooth animations, gradients, and l
 git clone https://github.com/<your-username>/<repo-name>.git
 cd <repo-name>
 ```
-###2.
-Open locally
+###2.Open locally
 
-Double-click index.html or open in browser:
+-Double-click index.html or open in browser:
 
-open index.html   # macOS
-start index.html  # Windows
+# macOS
+open index.html
+
+# Windows
+start index.html
 
 
-Deploy
+###3.Deploy
 
 Netlify: drag & drop the project folder on Netlify Drop
 
