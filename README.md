@@ -49,3 +49,31 @@ start index.html
 - Netlify: drag & drop the project folder on Netlify Drop
 - GitHub Pages: enable in repo Settings → Pages → Source: main / root
 - Vercel: import the repo and deploy (static site, no build step)
+
+---
+## 🤝 Contributing
+
+### Contributions are always welcome!.If you have ideas to improve the design or add new sections:
+
+- 1.Fork the repo
+
+- 2.Create your feature branch (git checkout -b feature-name)
+
+- 3.Commit changes (git commit -m 'Add some feature')
+
+ - 4.Push to the branch (git push origin feature-name)
+
+- 5.Open a Pull Request
+
+---
+
+## 🧑‍💻 Author
+Hardik Mathur
+
+
+
+---
+
+## 📜 License
+
+This project is licensed under the MIT License
