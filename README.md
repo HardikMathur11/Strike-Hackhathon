@@ -8,7 +8,7 @@ STRIKE is a modern and visually appealing educational landing page designed usin
 This project focuses on **clean UI design**, smooth animations, gradients, and layout balance — all implemented **without JavaScript** to demonstrate strong HTML/CSS skills.
 
 ---
-##💡 Tech Stack
+## 💡 Tech Stack
 
 - HTML5
 - CSS3 (Flexbox, Grid, Animations, Transitions)
