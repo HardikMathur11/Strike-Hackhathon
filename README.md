@@ -28,20 +28,14 @@ This project focuses on **clean UI design**, smooth animations, gradients, and l
 
 ## ⚙️ Setup Instructions
 
+## ⚙️ Setup Instructions
+
 ### 1. Clone the Repository
 ```bash
 git clone https://github.com/<your-username>/<repo-name>.git
 cd <repo-name>
-
-
-Setup Instructions
-
-Clone the repo
-
-git clone https://github.com/<your-username>/<repo-name>.git
-cd <repo-name>
-
-
+```
+###2.
 Open locally
 
 Double-click index.html or open in browser:
