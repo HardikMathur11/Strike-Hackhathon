@@ -24,7 +24,7 @@ This project focuses on **clean UI design**, smooth animations, gradients, and l
 
 ---
 
-## [🔗 Live Demo](https://lnkd.in/emXBwnw2](https://strikehardik.netlify.app/) — Visit STRIKE Website
+## [🔗 Live Demo](https://strikehardik.netlify.app/) — Visit STRIKE Website
 ---
 
 ## ⚙️ Setup Instructions
