@@ -8,10 +8,10 @@ STRIKE is a modern and visually appealing educational landing page designed usin
 This project focuses on **clean UI design**, smooth animations, gradients, and layout balance — all implemented **without JavaScript** to demonstrate strong HTML/CSS skills.
 
 ---
-💡 Tech Stack
+##💡 Tech Stack
 
--HTML5
--CSS3 (Flexbox, Grid, Animations, Transitions)
+- HTML5
+- CSS3 (Flexbox, Grid, Animations, Transitions)
 
 ---
 
@@ -24,11 +24,8 @@ This project focuses on **clean UI design**, smooth animations, gradients, and l
 
 ---
 
-## [🔗 Live Demo](https://lnkd.in/emXBwnw2) — Visit STRIKE Website
-
+## [🔗 Live Demo]([https://lnkd.in/emXBwnw2](https://strikehardik.netlify.app/)) — Visit STRIKE Website
 ---
-
-## ⚙️ Setup Instructions
 
 ## ⚙️ Setup Instructions
 
@@ -37,9 +34,8 @@ This project focuses on **clean UI design**, smooth animations, gradients, and l
 git clone https://github.com/<your-username>/<repo-name>.git
 cd <repo-name>
 ```
-###2.Open locally
-
--Double-click index.html or open in browser:
+### 2.Open locally
+- Double-click index.html or open in browser:
 
 # macOS
 open index.html
@@ -48,10 +44,8 @@ open index.html
 start index.html
 
 
-###3.Deploy
+### 3.Deploy
 
-Netlify: drag & drop the project folder on Netlify Drop
-
-GitHub Pages: enable in repo Settings → Pages → Source: main / root
-
-Vercel: import the repo and deploy (static site, no build step)
+- Netlify: drag & drop the project folder on Netlify Drop
+- GitHub Pages: enable in repo Settings → Pages → Source: main / root
+- Vercel: import the repo and deploy (static site, no build step)
